@@ -1,0 +1,7 @@
+baseURL = 'https://guinsooralina.github.io/KP-/'
+languageCode = 'ru-ru'
+title = 'ЛР-1 · Портфолио guinsooralina'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  description = 'Учебное портфолио: проекты, технологии и заметки о разработке.'
